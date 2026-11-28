@@ -1,6 +1,6 @@
 # Python Jeopardy
 
-Status: On Hold
+Status: Archived
 
 A version of the classic Jeopardy game show programmed in python and pygame.  The game comes with thousands of preloaded questions from previous Jeopardy games, but also allows users to create their own custom games.
  
